@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Корзина</title>
+    <link rel="stylesheet" href="./food.css">
+</head>
+<body>
+
+<div class="header">
+    <div class="mu">
+        <img src="./img/Logo.svg" style="width: 169px; height: 30px;" alt="Логотип">
+    </div>
+    <ul class="di">
+        <li><a href="./creat.html">АКЦИИ</a></li>
+        <li class="cuco">
+            <select class="cico1">
+                <option>горячие блюда</option>
+                <option>супы</option>
+                <option>хинкале</option>
+            </select>
+        </li>
+        <li>
+            <select class="cico2">
+                <option>холодное</option>
+            </select>
+        </li>
+        <li><a href="./creat.html">СВЕЖАЯ ВЫПЕЧКА</a></li>
+        <li><a href="./creat.html">ДЕСЕРТЫ</a></li>
+        <li><a href="./creat.html">НАПИТКИ</a></li>
+    </ul>
+    <div class="vector">
+        <button><img src="./img/Vector (1).svg" alt="Иконка 1"></button>
+        <a href="basket.html" class="cart-btn">
+            <img src="./img/Vector (2).svg" alt="Корзина">
+            <span id="header_basket_btn" class="cart-count">0</span>
+        </a>
+        <button><img src="./img/Vector.svg" alt="Иконка 3"></button>
+    </div>
+</div>
+
+    <div style="color: white">
+        <h1 style="margin-bottom: 20px">СТРАНИЦА КОРЗИНЫ</h1>
+        
+        <div class="basket-list">
+
+        </div>
+
+        <h4 id="full-price">Итог <span></span> </h4>
+    </div>
+<script src="./basket.js"></script>
+</body>
+</html>

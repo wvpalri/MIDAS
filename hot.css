@@ -1,0 +1,41 @@
+#hot-eat-container {
+    /* display: flex; */
+    /* justify-content: flex-start; */
+    /* max-width: 1400px;  */
+    margin: 0 auto;
+}
+
+.menu-item {
+    /* width: calc(33.333% - 13.333px);  */
+    display: flex; 
+    flex-direction: column;
+    box-sizing: border-box; 
+
+}
+.hot-bluda{
+    max-width: 1400px;
+    margin: 0 auto;
+    color: aliceblue;
+
+}
+
+
+
+
+.add-to-cart-btn {
+    width: 40px; 
+    height: 40px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.add-to-cart-btn img {
+    width: 20px; 
+    height: 20px;
+}
+
+
+
+
